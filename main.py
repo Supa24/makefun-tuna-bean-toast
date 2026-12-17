@@ -26,6 +26,8 @@ Pro tip: mashing only half the beans makes a creamy binder with no mayo, while t
 def main() -> None:
     import os
 
+    assert 600 <= len(CARD) <= 950, "card stays scannable at midnight"
+
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(CARD)
